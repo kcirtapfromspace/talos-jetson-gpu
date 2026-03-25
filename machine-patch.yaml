@@ -1,0 +1,19 @@
+machine:
+  kernel:
+    modules:
+      - name: dwmac_tegra
+      - name: nvgpu
+      - name: nvmap_stub
+  install:
+    extraKernelArgs:
+      - iommu.passthrough=1
+      - cma=256M
+  registries:
+    mirrors:
+      192.168.25.201:5050:
+        endpoints:
+          - http://192.168.25.201:5050
+    config:
+      192.168.25.201:5050:
+        tls:
+          insecureSkipVerify: true

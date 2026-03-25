@@ -1,0 +1,10 @@
+linux-6.18.18/
+nvidia-oot/
+nvgpu/
+nvdisplay/
+l4t-libs/
+firmware/
+*.tar.xz
+*.tbz2
+*.log
+*.raw
